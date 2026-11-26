@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+}
+
+.cabeçalho{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(0, 0, 133);
+    color: rgb(255, 255, 255);
+    padding: 15px;
+}
+
+.cabeçalho a{
+    text-decoration: none;
+    color: white;
+}
+.cartão{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.item-cartao{
+    background-color: rgb(135, 181, 212);
+    color: white;
+    text-align: center;
+    padding:15px;
+    margin:20px;
+    border-radius:15px;
+}

@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+}
+
+.cabeçalho{
+    display: flex;
+    justify-content: space-between;
+    background-color: blue;
+    color: white;
+    padding: 20px;
+}
+
+.cabecalho a{
+    text-decoration: nome;
+    color: white;
+}

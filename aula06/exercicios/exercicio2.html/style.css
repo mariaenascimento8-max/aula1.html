@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+}
+.cabeçalho{
+    background-color: rgb(54, 54, 155);
+    height: 120px;
+}
+.cabeçalho h2{
+    padding-top:40px;
+    text-align: center;
+    background-color: rgb(50, 50, 137);
+    color: white;
+}
+
+.cabeçalho p{
+    text-align: center;
+    color: white;
+}
+
+
+.item{
+    background-color: #ffffff;
+    border:px ;
+    padding: 80px;
+    margin-right: 100px;
+    
+}

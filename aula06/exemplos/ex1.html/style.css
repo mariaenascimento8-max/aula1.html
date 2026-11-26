@@ -1,0 +1,56 @@
+.caixa1{
+    background-color: blue;
+    color: white;
+    width: 310px;
+    height:100px;
+}
+
+.displayb{
+    background-color: rgb(127, 223, 255);
+    margin-top: 10px;
+}
+
+.spanin{
+    background-color: rgb(103, 188, 231);
+}
+
+.caixa{
+    background-color: blueviolet;
+    border: 5px solid black;
+    color: white;
+
+    margin: 5px 0 0 0;
+    padding: 10px;
+}
+
+.area-flex{
+    margin-top: 10px;
+    display:flex;
+    border:5px dashed black;
+    justify-content: center;
+    align-items: center;
+    height:auto;
+    flex-direction: column;
+}
+
+.item{
+    background-color: #c226a8;
+    border:1px solid black;
+    padding: 20px;
+    margin-right: 5px;
+}
+
+.cartão{
+    display: grid;
+    grid-template-columns: reapeat(3,1fr);
+    margin-top: 10px;
+}
+
+.item-cartao{
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding:20px;
+    margin:10px;
+    border-radius:10px;
+}

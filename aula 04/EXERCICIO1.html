@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset= "UTF-8">
+        <title>exemplo 2 - formularios</title>
+    </head>
+    <body>
+        <header>
+            <h1 style=" text-align: center;">
+                cadrastro de alunos
+            </h1>
+        </header>
+        <main>
+            <!-- formulario de cadrastro-->
+             <form action="#" method="GET">
+                <!--nome do aluno-->
+                <label for="nome">
+                    nome aluno
+                </label>
+                <input type="text" id=" nome"
+                name="nome" required>
+                <br>
+                <br>
+
+                <!--email do aluno-->
+                <label for="email">email do aluno</label>
+                <input type = "email" id="email"
+                name="email" required
+                >
+
+                <br>
+                <br>
+
+                <!-- campo de telefone -->
+                 <label for = "telefone"> telefone do aluno</label>
+                 <input type="tel" id="telefone"
+                 name="telefone" required>
+                 
+                 <br>
+                 <br>
+
+                 <!--campo data de Nascimento-->
+                 <label for ="dataNascimento">data de nascimento</label>
+                 <input type="date" id="dataNascimento"
+                 name="dataNascimento" required>
+
+                 <br>
+                 <br>
+
+                 <!--idade do aluno-->
+                 <label for=""> idade do aluno</label>
+                 <input type="number" id="idade"
+                 name="idade" required>
+
+                 <br>
+                 <br>
+
+                 <!--campo de escola-->
+                 <label >
+                    voce estuda para as provas?
+                 </label>
+                 <br>
+                 <!-- radio button so pode ser escolhido uma vez-->
+                  <label for = "sim"> sim, eu estudo</label>
+                 <input type="radio" value=" sim"
+                 id="sim" name="sim">
+
+                 <br>
+                 <label for ="pergunta">nao estudo</label>
+                 <input type ="radio" value="nao"
+                 id="nao" name="pergunta">
+                 <br><br>
+
+                 <!--campo range-->
+                 <label for ="progresso">
+                    o quanto voce gosta das aulas do SENAI
+                 </label>
+                 <!--input do tipo range cria uma barra de progresso-->
+                 <input type="range" id="progresso"
+                 name="progresso">
+                 <br><br>
+
+                 <!-- input de cor -->
+                  <label for ="cor">
+                    escolha sua cor favorita
+                  </label>
+                  <input type="color"
+                  id="cor" name="cor">
+                  <br><br>
+
+                 <label for="opcao">selecione a sua sala</label>
+                 <!-- campo de seleção-->
+                   <select name="opcao" id="opcao">
+                    <!-- criando opcoes para selecionar-->
+                     <option value =""selected
+                     disabled>selecione...</option>
+                     <option value="sala vermelha">sala vermelha</option>
+                     <option value="sala azul">sala azul</option>
+                     <option value="sala verde">sala verde</option>
+                     </select>
+                     <br><br>
+
+                     <!--campo de arquivo-->
+                     <label for ="file">envie sua foto</label>
+                     <input type="file" id="file" name="file">
+                     <br><br>
+
+                     <!--campo com textarea-->
+                     <label for="">observação</label>
+                     <textarea name="observações" id="observações"
+                     rows="8" cols="50">
+                     </textarea>
+                     <br><br>
+
+                     <!-- Campo com checkbox -->
+                    <input type="checkbox" id="termos"
+                    name="termos" value="termos">
+                    <label for="termos">
+                        Li e concordo com os termos
+                    </label>
+
+                    <br>
+
+                    <input type="checkbox" id="receberEmail"
+                    name="receberEmail" value="receberEmail">
+                    <label for="receberEmail">
+                        Desejo receber e-mail de divulgação
+                    </label>
+
+                    <br>
+
+                    <input type="checkbox" id="receberSms"
+                    name="receberSms" value="receberSms">
+                    <label for="receberSms">
+                        Desejo receber Sms de divulgação
+                    </label>
+
+                    <br>
+                    <br>
+                    <!--botao de envio-->
+                <button  type="submit" >enviar</button>
+             </form>
+        </main>
+    </body>
+</html>
